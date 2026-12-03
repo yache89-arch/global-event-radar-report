@@ -1,25 +1,5 @@
 [
   {
-    "date": "2026-11-03",
-    "events": [
-      {
-        "event": "Dreamforce",
-        "brand": "reuters",
-        "published": ""
-      },
-      {
-        "event": "Mini Content  — World Premiere",
-        "brand": "mercedes",
-        "published": "2026-11-03T01:44:49Z"
-      },
-      {
-        "event": "carregando ess ncia cristo gabriela paz",
-        "brand": "ces",
-        "published": "2026-11-02T12:36:38Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-05",
     "events": [
       {
@@ -216,6 +196,26 @@
         "event": "beim einkaufen kauft sie bald uns",
         "brand": "ifa",
         "published": "2026-11-27T16:00:01Z"
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04",
+    "events": [
+      {
+        "event": "Dreamforce",
+        "brand": "reuters",
+        "published": ""
+      },
+      {
+        "event": "ces 2027 meet halls",
+        "brand": "ces",
+        "published": "2026-12-03T14:17:50Z"
+      },
+      {
+        "event": "CES",
+        "brand": "samsung",
+        "published": ""
       }
     ]
   }

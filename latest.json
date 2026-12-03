@@ -1,45 +1,45 @@
 {
   "ready": true,
-  "generated_at": "2026-11-28T13:24:29.087220+09:00",
+  "generated_at": "2026-12-04T06:54:10.849096+09:00",
   "events": [
     {
-      "event": "AWS re:Invent",
-      "title": "Amazon’s AWS CEO says engineering, not kill switches, is path to AI safety",
-      "what_happened": "Amazon’s AWS CEO says engineering, not kill switches, is path to AI safety · Unlocking the Future: Key Announcements from the AWS re:Invent 2025 Keynote by CEO Matt Garman | AWS Builder Center",
+      "event": "Dreamforce",
+      "title": "OpenAI to press ahead with data-center expansion despite midterm sweep, CFO tells CNBC",
+      "what_happened": "OpenAI to press ahead with data-center expansion despite midterm sweep, CFO tells CNBC · COMMENTARY: Wall Street withstands AI blues. What about Nvidia shock?",
       "summary_points": [
-        "Amazon’s AWS CEO says engineering, not kill switches, is path to AI safety",
-        "Unlocking the Future: Key Announcements from the AWS re:Invent 2025 Keynote by CEO Matt Garman | AWS Builder Center",
-        "A conference guide to AWS re:Invent 2025 | TechTarget"
+        "OpenAI to press ahead with data-center expansion despite midterm sweep, CFO tells CNBC",
+        "COMMENTARY: Wall Street withstands AI blues. What about Nvidia shock?",
+        "COMMENTARY: Anthropic debuts to skeptics and dogged believers"
       ],
       "thumbnail": "",
-      "video_url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNd1h2Mk12TldYZnlQcHE2RU5JcnBHYWExZUx1dFdXMFRfQS15Sk1aOGpUS3k1Y0JTOWNrdWxWTWE2QnU5TU15MGJyakZYQXFJTkNIdVcxbC14aHktNlNsWFA3aW9EVEE3TGFzUTJFZlExTHVmbTBYQnlKLVdLTlNieG41Unc0OEo4UDY4dFVWMERCZVVNLW9aOFk0bG9yZU9IdFZaanZDZ0JwX2I5SEtETDJ5YnltM2podWFHeEZn?oc=5",
+      "video_url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNRFVIUW5SSGZmTGw2cnZmN0tEbE5zWGZVekdqazlncUFkSVo2Q3ZOMFlyS2xEbHY3NVhOalJzeFRCTWIxR2xydFdUaVQxZ3RMbk9yRzN1UEt6VnZHd0FycnVPTVhhWmx6QUhHeF92MVVqWFpQYWdaVEpia1c1Qk5qYXFpYTRWS3JMUkV6eXFUM1drV1RqdDJ3VkNKb3lELWhwbl9DU1Z5V0h3d3pHNmxIcWZQd3o3aV8yUU1OSkdmTF9KVENvRU5XQ0MyYV9UX0NsUEEyTA?oc=5",
       "selection_level": 2
     },
     {
-      "event": "siaran langsung mwc cibeber",
-      "title": "Siaran langsung MWC NU Cibeber",
-      "what_happened": "Siaran langsung MWC NU Cibeber · MWC 2026: Key Announcements from Day 0 and Day 1",
+      "event": "ces 2027 meet halls",
+      "title": "CES 2027: Meet the Halls",
+      "what_happened": "CES 2027: Meet the Halls · Keynotes",
       "summary_points": [
-        "Siaran langsung MWC NU Cibeber",
-        "MWC 2026: Key Announcements from Day 0 and Day 1",
-        "MWC 2026 Keynote 1: Leading Intelligent, Inclusive Future"
+        "CES 2027: Meet the Halls",
+        "Keynotes",
+        "CES - The Most Powerful Tech Event in the World"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/4VYSdfrfbjI/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=4VYSdfrfbjI",
+      "thumbnail": "https://i.ytimg.com/vi/mFDupyEoYAg/hqdefault.jpg",
+      "video_url": "https://www.youtube.com/watch?v=mFDupyEoYAg",
       "selection_level": 1
     },
     {
-      "event": "beim einkaufen kauft sie bald uns",
-      "title": "KI beim Einkaufen: Kauft sie bald für uns ein?",
-      "what_happened": "KI beim Einkaufen: Kauft sie bald für uns ein? · IFA 2026: AMD Teases Major AI Announcements For Opening Keynote – channelnews",
+      "event": "CES",
+      "title": "Samsung Prepares First Humanoid Robot Reveal for CES in January",
+      "what_happened": "Samsung Prepares First Humanoid Robot Reveal for CES in January · 아틀라스 이어 또 CES 주인공?…급등한 로봇주, 더 오를까",
       "summary_points": [
-        "KI beim Einkaufen: Kauft sie bald für uns ein?",
-        "IFA 2026: AMD Teases Major AI Announcements For Opening Keynote – channelnews",
-        "IFA Opening Keynote 2026 by AMD: The Era of Personal AI | IFA Berlin 2027 - Innovation For All"
+        "Samsung Prepares First Humanoid Robot Reveal for CES in January",
+        "아틀라스 이어 또 CES 주인공?…급등한 로봇주, 더 오를까",
+        "삼성 2나노 적용 딥엑스 AI칩, CES 혁신상 수상"
       ],
-      "thumbnail": "https://i.ytimg.com/vi/-07bUheTkyE/hqdefault.jpg",
-      "video_url": "https://www.youtube.com/watch?v=-07bUheTkyE",
-      "selection_level": 1
+      "thumbnail": "",
+      "video_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLXJYRHp1TXltS0xva3AxVlpHLWctS3k5el9lbnc2WXdJYi1SZnZ5Z1czWEpjRm1jUzdJbDcwOTd5SU5sVU9qS3FZWnVlSk95amNDNk1aN1FfTHJuR1NjakI3Z1NLdjVoV0tFQXVYaHJ1cGZCUXhtMy01eVJMejkza2ktX2dUajdlTk9Sb1ExZXVlbU9CWHQxM1VjT0VhVDVIREVWZVdmbUhTZXdQejhrcjYyTko?oc=5",
+      "selection_level": 2
     }
   ]
 }
