@@ -1,25 +1,5 @@
 [
   {
-    "date": "2026-11-11",
-    "events": [
-      {
-        "event": "Adobe MAX",
-        "brand": "adobe",
-        "published": "2026-11-10T15:02:36Z"
-      },
-      {
-        "event": "IFA",
-        "brand": "ifa",
-        "published": ""
-      },
-      {
-        "event": "Marvel Entertainment — Launch Event",
-        "brand": "disney",
-        "published": "2026-11-10T21:01:37Z"
-      }
-    ]
-  },
-  {
     "date": "2026-11-13",
     "events": [
       {
@@ -176,6 +156,26 @@
         "event": "VivaTech",
         "brand": "vivatech",
         "published": ""
+      }
+    ]
+  },
+  {
+    "date": "2026-12-12",
+    "events": [
+      {
+        "event": "Adobe MAX",
+        "brand": "adobe",
+        "published": ""
+      },
+      {
+        "event": "Paramount Pictures UK — World Premiere",
+        "brand": "paramount pictures uk",
+        "published": "2026-12-11T14:30:40Z"
+      },
+      {
+        "event": "technik trends 2027 gfu marktprognose",
+        "brand": "ifa",
+        "published": "2026-12-11T16:00:13Z"
       }
     ]
   }
